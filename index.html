@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<title>Wayfinder Notebook 2026 · The year in signals</title>
+<meta name="description" content="Trace a year of AI and media through the 38 editions of Ezra Eeman’s Wayfinder Notebook.">
+<meta name="theme-color" content="#06080d">
+<link rel="icon" href="icon.svg"><link rel="preload" href="fonts/Blanka-Regular.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="fonts/Raleway-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="notebook.css">
+<script defer src="editions.js"></script><script defer src="stories.js"></script><script defer src="text.js"></script><script defer src="reading.js"></script><script defer src="terrain.js"></script><script defer src="notebook.js"></script><script defer src="app.js"></script>
+</head><body>
+<header><a class="brand" href="#explore"><span>WAYFINDER</span><em>Notebook 2026</em></a>
+<nav aria-label="Main"><a href="#explore" data-ico="map">Explore</a><a href="#editions" data-ico="grid">Editions</a><a href="#saved" data-ico="mark">My notebook</a></nav>
+<div class="tools"><button id="search" data-ico="search" aria-label="Search the notebook"><span>Search</span><kbd>/</kbd></button><button id="about" data-ico="info" aria-label="About this project" title="About this project"></button></div></header>
+<main id="explore">
+<section class="intro"><h1>The year in signals</h1>
+<p>Explore a year of AI and media through 38 editions of Wayfinder.</p>
+<div class="filters" aria-label="Filter by story type" id="filters"></div>
+<button class="surprise" id="surprise" data-ico="shuffle"><span>Surprise me</span></button>
+</section>
+<section class="stage" aria-label="Interactive map of stories and editions">
+<div id="space"><div id="world"><canvas aria-hidden="true" id="terrain"></canvas><canvas aria-hidden="true" id="glints"></canvas><div id="markers"></div></div></div>
+<div class="maptools"><button data-ico="plus" title="Zoom in" aria-label="Zoom in" id="plus"></button><button data-ico="minus" title="Zoom out" aria-label="Zoom out" id="minus"></button><button data-ico="fit" title="Reset map" aria-label="Reset map" id="fit"></button></div>
+<div id="hint"><span data-ico="pointer"></span><span id="hinttext">Select a point to explore</span></div>
+<div id="monthCard" hidden></div></section>
+<footer id="timeline" aria-label="Explore by month"><button class="play" id="play" aria-label="Play the year" title="Play the year" data-ico="play"></button><div id="months"></div><button id="allYear" class="year" aria-pressed="true" data-ico="calendar">Full year</button></footer>
+</main>
+<main id="collection" hidden></main>
+<main id="export" hidden></main>
+<dialog id="drawer" aria-label="Reading panel"><div class="dhead"><button id="back" data-ico="back">Back</button><span id="dlabel"></span><button aria-label="Close panel" data-ico="x" id="close"></button></div><article id="detail"></article></dialog>
+<dialog id="finder" aria-label="Search the year"><div class="findtop"><span data-ico="search"></span><input id="query" type="search" placeholder="Search a topic or ask a question…" aria-label="Search the editions" autocomplete="off"><button data-ico="x" aria-label="Close search" id="cancel"></button></div><div id="hits"></div></dialog>
+<div role="status" id="toast"></div>
+</body></html>
