@@ -1,6 +1,6 @@
 /* Add the full, shareable YouTube or Vimeo URL here once uploaded.
    For an unlisted Vimeo video, retain the privacy hash in the URL. */
-const VIDEO_URL = '';
+const VIDEO_URL = 'https://youtu.be/rodBTdv9A70';
 
 function getVideo(source) {
   try {
