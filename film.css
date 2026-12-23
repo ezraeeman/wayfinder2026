@@ -6,7 +6,7 @@
 .film-hero { padding-top:clamp(28px,5vw,76px); }
 .film-heading { display:flex; justify-content:space-between; align-items:flex-end; gap:28px; }
 .film-kicker { font:600 12px/1.55 Raleway,sans-serif; letter-spacing:.18em; color:var(--mute); margin:0 0 15px; }
-.film-heading h1 { font-size:clamp(32px,5.5vw,88px); line-height:1.08; }
+.film-heading h1 { font-size:clamp(32px,4.4vw,72px); line-height:1.08; text-wrap:balance; }
 .title-break { display:none; }
 .film-meta { text-align:right; flex-shrink:0; color:var(--soft); font-size:15px; line-height:1.65; padding-bottom:5px; }
 .film-meta span { color:var(--mute); font-size:14px; }
