@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Other Side of the Screen · Wayfinder Notebook 2026</title>
+<meta name="description" content="A short visual essay by Ezra Eeman on the changing world of AI and media, and an exploration of filmmaking with AI.">
+<meta name="theme-color" content="#06080d">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/Blanka-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="fonts/Raleway-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="film.css">
+<script defer src="film.js"></script>
+</head>
+<body class="film-page">
+<header>
+<a class="brand" href="index.html#explore"><span>WAYFINDER</span><em>Notebook 2026</em></a>
+<nav aria-label="Main">
+<a href="index.html#explore"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.7 5.3L8 16l2.7-5.3Z"/></svg>Explore</a>
+<a href="index.html#editions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Editions</a>
+<a href="film.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg>Video essay</a>
+<a href="index.html#saved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-5-7 5Z"/></svg>My notebook</a>
+</nav>
+<div class="tools film-tools"><a href="#making">How it was made</a></div>
+</header>
+<main class="film-main">
+<section class="film-hero" aria-labelledby="film-title">
+<div class="film-heading">
+<div>
+<p class="film-kicker">A WAYFINDER VIDEO ESSAY</p>
+<h1 id="film-title">The Other Side<br class="title-break"> of the Screen</h1>
+</div>
+<p class="film-meta">Directed by Ezra Eeman<br><span>1 min 49 sec · 2026</span></p>
+</div>
+<p class="film-deck">A visual essay about the shift from a world we see to a world that increasingly sees for us — and an experiment in what it means to make a film with AI.</p>
+<div class="film-player" id="film-player">
+<div class="player-placeholder" id="player-placeholder">
+<div class="player-lines" aria-hidden="true"></div>
+<p id="player-status">Film coming soon</p>
+<button id="play-film" class="film-play" type="button" hidden aria-label="Play The Other Side of the Screen"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg><span>Play film</span></button>
+</div>
+</div>
+<div class="player-footer">
+<span>Wayfinder Notebook 2026</span>
+<a id="external-video" target="_blank" rel="noopener noreferrer" hidden>Watch on the video platform ↗</a>
+<a href="#making" class="down-link">How it was made ↓</a>
+</div>
+</section>
+
+<article class="making" id="making" aria-labelledby="making-title">
+<div class="article-intro prose">
+<p class="film-kicker">BEHIND THE FILM</p>
+<h2 id="making-title">Making The Other Side of the Screen</h2>
+<p class="article-lead">This short film started from my Wayfinder Notebook 2026. I didn’t want to repeat what I had already made. I wanted to find out whether an AI model could help turn it into something closer to a visual essay, with its own rhythm, images and sound.</p>
+</div>
+<section class="prose">
+<h3>Starting from a treatment</h3>
+<p>Before anything was generated, I wrote a production treatment: what the film is about, what it should feel like and what the voice should say. It follows one shift. There is the world we see, and increasingly there is a world that sees for us.</p>
+<p>Claude turned that treatment into a storyboard, shot by shot. Only when I was happy with the direction did we start making it.</p>
+<h3>Building a visual world</h3>
+<p>I wanted a mix of textures: crisp cinematic shots, images that feel like Super 8 and Super 16, the machine’s way of looking, and graphics that draw on early animation. It goes back to my years as a film student, working with found footage and surrounded by French avant-garde and media theory.</p>
+<p>One thing to be clear about: the old footage isn’t old. Every archive-looking shot was generated.</p>
+</section>
+<figure class="film-figure">
+<a href="film-assets/visual-motion-language.webp" target="_blank" rel="noopener" aria-label="Open the visual and motion language moodboard at full size"><img src="film-assets/visual-motion-language.webp" alt="Visual and motion language moodboard: photographic textures, machine vision, recursive geometry, animation patterns, graphic overlays, colours and the rhythm of the film." width="2048" height="1152" loading="lazy"></a>
+<figcaption><span>The world of the film: images, textures, colour and rhythm.</span><a href="film-assets/visual-motion-language.webp" target="_blank" rel="noopener">View full size ↗</a></figcaption>
+</figure>
+<section class="prose">
+<h3>Making it together</h3>
+<p>The images and video clips were generated through ElevenLabs. The graphics, titles and animation were not: Claude Opus 5.6 built those as software, and then cut the film and mixed the sound. That makes a real difference. A title, a line or a layer can be moved, timed and changed without generating the whole shot again.</p>
+<p>My part was the sourcing, the analysis, the art direction and the judgement about what works.</p>
+</section>
+<figure class="film-figure">
+<a href="film-assets/how-it-was-made.webp" target="_blank" rel="noopener" aria-label="Open the production process graphic at full size"><img src="film-assets/how-it-was-made.webp" alt="Production process showing human sourcing, analysis, treatment, art direction, sound choices and judgement alongside model-generated storyboards, images, video, animation, voice, music, editing and mixing." width="2048" height="1152" loading="lazy"></a>
+<figcaption><span>What I did, what the models did, and the back and forth in between.</span><a href="film-assets/how-it-was-made.webp" target="_blank" rel="noopener">View full size ↗</a></figcaption>
+</figure>
+<section class="prose">
+<h3>What changed along the way</h3>
+<p>The first version was not the final one, and most changes came from simply watching it.</p>
+<p>In the opening shot the rain moved on the window, but the cars in the street stood still. It looked odd, so the shot was redone. A scene with two railway tracks felt dead and was hard to read. It got clearer words, one idea at a time, and music and a train that keep it moving.</p>
+<p>We also tried two soundscapes, one electronic and one with piano and strings. I picked the second. And now and then the sound of a clip comes through, like the wind in the sheets or a woman talking at her kitchen table, as a counterpoint to the music and the narrator.</p>
+<h3>What I take from it</h3>
+<p>The first result out of the box is rarely what I am looking for. But once you know the model can work with rhythm, layers, sound and style, you can direct it. It starts to feel less like a generator and more like a creative assistant.</p>
+</section>
+<section class="film-credits prose" aria-labelledby="credits-title">
+<h3 id="credits-title">Credits</h3>
+<p class="credit-director">Directed by Ezra Eeman.<span>1 minute 49 · 23 shots · 17 video clips</span></p>
+<dl>
+<div><dt>Storyboard, animation, edit and mix</dt><dd>Claude Opus 5.6</dd></div>
+<div><dt>Images</dt><dd>GPT Image 2.5 and 2.6</dd></div>
+<div><dt>Video</dt><dd>Kling 4.5 (preview)</dd></div>
+<div><dt>Voice, music and effects</dt><dd>ElevenLabs v4, Music 2.5, Sound Effects 3</dd></div>
+<div><dt>Machine view</dt><dd>Depth Anything V2</dd></div>
+</dl>
+</section>
+</article>
+<div class="film-end">
+<a href="index.html#explore">← Back to the Notebook</a>
+<span>Wayfinder Notebook 2026 · Ezra Eeman</span>
+</div>
+</main>
+</body>
+</html>
